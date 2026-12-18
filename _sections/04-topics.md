@@ -11,7 +11,7 @@ nav_id: topics
 | :--- | :--- |
 | Monogamy, class, and technology. | |
 
-| **Suggested Topics** (in no particular order) | **Notes About Proposed Topic** |
+| **Suggested Topics** (in no particular order) | **Proposer's Note** |
 | :--- | :--- |
 | Emotional capacity v. scheduling time | |
 | Is monogamy just a special case of polyamory? | |
@@ -19,5 +19,5 @@ nav_id: topics
 | Polyamory: What's in a Name? Language, Interpretation and Consequences | |
 | Policy and politic  | |
 | Old age and polyamory | |
-| There are awful high-profile poly people, and that's a good thing. | It is important not to think that because we're not the cultural norm, we must all be "the good guys." This kind of thinking leads to safeguarding nightmares. |
+| There are awful high-profile poly people, and that's OK | It is important not to think that because we're not the cultural norm, we must all be "the good guys." This kind of thinking leads to safeguarding nightmares. |
 
