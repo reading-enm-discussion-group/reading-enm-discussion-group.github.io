@@ -9,15 +9,5 @@ nav_id: topics
 
 | **Past Topics** | **Pre-discussion notes** |
 | :--- | :--- |
-| Monogamy, class, and technology. | |
-
-| **Suggested Topics** (in no particular order) | **Proposer's Note** |
-| :--- | :--- |
-| Emotional capacity v. scheduling time | |
-| Is monogamy just a special case of polyamory? | |
-| Polyamory and Safe(r) Sex in 2027 | How medical science advancements have gone almost un-noticed outside of the communities they directly affect. |
-| Polyamory: What's in a Name? Language, Interpretation and Consequences | |
-| Policy and politic  | |
-| Old age and polyamory | |
-| There are awful high-profile poly people, and that's OK | It is important not to think that because we're not the cultural norm, we must all be "the good guys." This kind of thinking leads to safeguarding nightmares. |
-
+| Monogamy, class, and technology. | Sarah Stein Lubrano's writing, like https://sarahsteinlubrano.substack.com/p/the-poor-cant-afford-the-benefits |
+| Polyamory: What's in a Name? | Discussion around terminology and shared understanding of 'poly language'. What do terms like 'polyamory' mean to people, what are the consequences of people having different understandings or personal definitions. Has our language become too complex and does it present a barrier to newcomers. |
